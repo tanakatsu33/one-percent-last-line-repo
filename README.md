@@ -1,0 +1,5 @@
+[![make.fun · u-luna-dev-one-percent-one-last-line-5ede3de4](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
+[![rank](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/tanakatsu33/one-percent-last-line-repo/rank.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
+[![reward](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/tanakatsu33/one-percent-last-line-repo/reward.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
+
+An entry for "One Percent, One Last Line": a phone at 1% speaks its final words, forgiving the charger that sat just out of reach. `main.ts` writes that single line to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`).
